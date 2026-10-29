@@ -1406,7 +1406,7 @@
             "documentation": "Change gameplay gamepad during gameplay.[List Button String](https://api.haxeflixel.com/flixel/input/gamepad/FlxGamepadInputID.html)",
             "args": "keybind:Array<String>"
         },
-        "addStageDataFromFile": {
+        "addStageDataFromStageFile": {
             "returns": "void",
             "documentation": "Same as `addStageData` but from stage json file.",
             "args": "tag:String, stageFile:String"
